@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunset Coffee &amp; Eatery - Where Every Sunset Feels Like Home.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    /* WARNA UTAMA + TYPOGRAPHY */
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#1c130b',
+              base: '#8a5128',
+              accent: '#f19a3e',
+              cream: '#f7f1e6',
+              soft: '#efe2d1'
+            }
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'serif'],
+            body: ['"Manrope"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 18px 40px -18px rgba(138, 81, 40, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="icon" type="image/png" href="assets/logo.jpg" class="rounded-full" />
+</head>
+
+<body
+  class="bg-brand-cream text-slate-900 font-body antialiased selection:bg-brand-accent selection:text-brand-dark scroll-smooth">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-br from-white via-brand-cream to-brand-soft"></div>
+  <!-- NAMA CAFE -->
+  <header class="sticky top-0 z-50">
+    <nav class="backdrop-blur bg-white/85 border-b border-white/60 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+        <a href="#hero" class="flex items-center gap-3">
+          <div
+            class="h-10 w-10 rounded-full bg-white border border-brand-base/30 shadow-sm overflow-hidden grid place-items-center">
+            <img src="assets/logo.jpg" alt="Logo Sunset Coffee &amp; Eatery" class="h-full w-full object-cover">
+          </div>
+          <div>
+            <p class="font-heading text-lg text-brand-base">Sunset Coffee &amp; Eatery</p>
+            <p class="text-xs text-slate-500">Where Every Sunset Feels Like Home | Condongcatur, Sleman</p>
+          </div>
+        </a>
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#story" class="text-slate-700 hover:text-brand-base transition">Story</a>
+          <a href="#menu" class="text-slate-700 hover:text-brand-base transition">Menu</a>
+          <a href="#vibes" class="text-slate-700 hover:text-brand-base transition">Vibes</a>
+          <a href="#testimonials" class="text-slate-700 hover:text-brand-base transition">Testimonials</a>
+          <a href="#contact" class="text-slate-700 hover:text-brand-base transition">Contact</a>
+          <!-- CTA BUTTON LINK -->
+          <a href="https://wa.me/628112791000"
+            class="px-4 py-2 rounded-full bg-brand-base text-white shadow-md hover:-translate-y-0.5 hover:shadow-lg transition">Chat
+            / Reservasi</a>
+        </div>
+        <button id="mobileMenuBtn"
+          class="md:hidden text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-accent p-2 rounded-full"
+          aria-label="Toggle navigation">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="md:hidden max-h-0 overflow-hidden transition-[max-height] duration-300 ease-in-out">
+        <div class="px-4 pb-4 space-y-2 text-sm font-medium bg-white/90">
+          <a href="#story" class="block px-3 py-2 rounded-lg hover:bg-brand-soft/60">Story</a>
+          <a href="#menu" class="block px-3 py-2 rounded-lg hover:bg-brand-soft/60">Menu</a>
+          <a href="#vibes" class="block px-3 py-2 rounded-lg hover:bg-brand-soft/60">Vibes</a>
+          <a href="#testimonials" class="block px-3 py-2 rounded-lg hover:bg-brand-soft/60">Testimonials</a>
+          <a href="#contact" class="block px-3 py-2 rounded-lg hover:bg-brand-soft/60">Contact</a>
+          <a href="https://wa.me/628112791000"
+            class="block px-3 py-2 rounded-lg bg-brand-base text-white text-center shadow hover:-translate-y-0.5 transition">Chat
+            / Reservasi</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="relative overflow-hidden">
+      <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-base via-black to-black opacity-70"></div>
+        <img src="/assets/vibes.jpg" alt="Suasana tropical aesthetic ala Bali di Sunset Coffee &amp; Eatery"
+          class="w-full h-full object-cover" />
+      </div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-white">
+        <div class="max-w-3xl space-y-6 reveal">
+          <!-- HEADLINE HERO -->
+          <p class="uppercase tracking-[0.3em] text-xs text-brand-soft">Tropical, semi-outdoor, Bali vibes</p>
+          <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl leading-tight">Sunset Coffee &amp; Eatery: Bali vibes
+            di Jogja, every sunset feels like home.</h1>
+          <!-- SUBHEADLINE HERO -->
+          <p class="text-base sm:text-lg text-white/85">Kafe tropical aesthetic di Condongcatur - Nologaten, dengan
+            area luas semi-outdoor, dekor rotan &amp; tanaman hijau, WiFi kencang plus banyak stop kontak. Favorit untuk
+            nongkrong santai, nugas, sampai hunting golden hour.</p>
+          <div class="flex flex-col sm:flex-row gap-3 sm:items-center">
+            <!-- CTA BUTTON LINK -->
+            <a href="https://wa.me/628112791000"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-white text-brand-base font-semibold shadow-lg hover:-translate-y-1 hover:shadow-xl transition">Chat
+              WhatsApp</a>
+            <a href="#menu"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-full border border-white/40 text-white font-semibold hover:bg-white/10 transition">Lihat
+              menu</a>
+          </div>
+          <div class="flex items-center gap-4 text-sm text-white/80">
+            <div class="flex -space-x-2">
+              <span
+                class="h-9 w-9 rounded-full bg-white/85 grid place-items-center text-brand-base font-semibold text-xs">SLM</span>
+              <span
+                class="h-9 w-9 rounded-full bg-white/70 grid place-items-center text-brand-base font-semibold text-xs">JOG</span>
+              <span
+                class="h-9 w-9 rounded-full bg-white/60 grid place-items-center text-brand-base font-semibold text-xs">DIY</span>
+            </div>
+            <p>Spot nongkrong dan nugas hits Sleman, cocok untuk mahasiswa, pekerja muda, dan keluarga.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-4 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-brand-base/80">Tentang Sunset Coffee &amp; Eatery</p>
+          <!-- CERITA CAFE -->
+          <h2 class="font-heading text-3xl sm:text-4xl text-brand-base">Tropical aesthetic ala Bali, luas, dan cozy
+            sampai larut.</h2>
+          <p class="text-slate-700 leading-relaxed">Begitu melangkah masuk, pengunjung disambut dekor rotan, furnitur
+            kayu earth tone, serta tanaman tropis besar yang bikin nuansa santai ala beach club Bali. Area semi-outdoor
+            tanpa halangan gedung bikin langit senja terlihat jelas dan jadi spot foto golden hour favorit.</p>
+          <p class="text-slate-700 leading-relaxed">WiFi kencang, stop kontak di hampir tiap meja, dan event live music
+            bulanan Sun Stage membuat Sunset Coffee &amp; Eatery cocok untuk kerja, meet-up komunitas, atau nongkrong
+            santai. Harga tetap ramah kantong mahasiswa meski tempatnya luas dan instagramable.</p>
+          <div class="flex gap-4">
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="text-3xl font-heading text-brand-base">4-5/5</p>
+              <p class="text-xs uppercase tracking-wide text-slate-500">Mayoritas rating online</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="text-3xl font-heading text-brand-base">09.00-00.30</p>
+              <p class="text-xs uppercase tracking-wide text-slate-500">Buka tiap hari</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative reveal">
+          <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-card border border-white/70">
+            <img src="/assets/vibes.jpg" alt="Area semi-outdoor tropical dengan dekor rotan dan tanaman hijau"
+              class="w-full h-full object-cover">
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-brand-base text-white px-5 py-4 rounded-2xl shadow-card">
+            <p class="font-heading text-lg">Sunset vibes di Nologaten.</p>
+            <p class="text-sm text-brand-accent">Langit senja, kopi enak, suasana hangat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="bg-white/80 border-y border-white/60 py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div class="space-y-2 reveal">
+            <p class="text-xs uppercase tracking-[0.25em] text-brand-base/80">Menu Highlights</p>
+            <!-- DAFTAR MENU -->
+            <h2 class="font-heading text-3xl sm:text-4xl text-brand-base">Signature coffee &amp; comfort bites ramah
+              kantong.</h2>
+            <p class="text-slate-700 max-w-2xl">Variasi kopi unik, teh segar, sampai ricebowl dan nasi goreng favorit.
+              Semua dengan harga bersahabat untuk mahasiswa dan komunitas.</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1cToTLhbkpyOD4RWlwQXX2UnNQHgvsvWN/view"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-brand-base hover:text-brand-dark transition reveal">
+            Menu Lengkap
+            <span aria-hidden="true">-&gt;</span>
+          </a>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Nasi Goreng Sunset</h3>
+              <span class="text-brand-accent font-semibold">Rp 28K</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Nasi goreng spesial dengan aroma daun jeruk, lauk pendamping, dan
+              telur hangat.</p>
+          </div>
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Chicken Mentai Ricebowl</h3>
+              <span class="text-brand-accent font-semibold">Rp 27K</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Nasi hangat dengan ayam crispy dan saus mentai creamy gurih.</p>
+          </div>
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Charcoal Latte</h3>
+              <span class="text-brand-accent font-semibold">Rp 30K</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Espresso latte dengan charcoal aktif, warna hitam elegan dan rasa
+              creamy.</p>
+          </div>
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Regal Caramel Macchiato</h3>
+              <span class="text-brand-accent font-semibold">Rp 30K</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Kopi macchiato dengan sirup karamel dan biskuit Regal manis gurih.
+            </p>
+          </div>
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Sun Stage Platter</h3>
+              <span class="text-brand-accent font-semibold">Rp 35K+</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Snack sharing untuk nonton live music: fries, wings, dan bites
+              crunchy.</p>
+          </div>
+          <div
+            class="reveal p-5 rounded-2xl bg-white shadow-card border border-white/70 hover:-translate-y-1 hover:shadow-xl transition">
+            <div class="flex items-start justify-between">
+              <h3 class="font-heading text-xl text-brand-base">Tropical Fruit Tea</h3>
+              <span class="text-brand-accent font-semibold">Rp 22K</span>
+            </div>
+            <p class="text-sm text-slate-700 mt-2">Es teh buah segar dengan potongan buah tropis, penawar panas siang
+              Jogja.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vibes" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 space-y-6">
+      <div class="space-y-2 reveal">
+        <p class="text-xs uppercase tracking-[0.25em] text-brand-base/80">Vibes</p>
+        <!-- GALLERY -->
+        <h2 class="font-heading text-3xl sm:text-4xl text-brand-base">Bali vibes, langit senja, siap nongkrong lama.
+        </h2>
+        <p class="text-slate-700 max-w-2xl">Semi-outdoor luas, pemandangan sunset jingga, WiFi kencang, banyak stop
+          kontak, plus event live music Sun Stage tiap bulan.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="Nongkrong Santai - spot luas dan cozy buat kumpul atau nugas">
+        </div>
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu2.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="Senja Instagramable - view sunset jingga untuk foto golden hour">
+        </div>
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu3.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="WiFi Kencang - internet stabil dan stop kontak di banyak meja">
+        </div>
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu4.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="Live Music - Sun Stage bulanan bikin suasana makin hidup">
+        </div>
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu5.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="Tropical Aesthetic - dekor rotan, kayu earth tone, dan tanaman hijau">
+        </div>
+        <div class="relative overflow-hidden rounded-2xl reveal">
+          <img src="/assets/menu6.jpg" class="w-full h-56 object-cover hover:scale-105 transition"
+            alt="Focus Zone - meja luas dan cahaya natural untuk belajar atau kerja">
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="bg-brand-base text-brand-cream py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="space-y-2 reveal">
+            <p class="text-xs uppercase tracking-[0.25em] text-brand-soft/80">Testimonials</p>
+            <!-- TESTIMONI -->
+            <h2 class="font-heading text-3xl sm:text-4xl">Disuka karena cozy, murah, dan sunset-nya cakep.</h2>
+          </div>
+          <p class="text-brand-soft max-w-lg reveal">Ringkasan review: tempat luas dan estetik, WiFi kencang, colokan
+            banyak, menu enak harga terjangkau. Catatan: bisa ramai saat jam sibuk.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <figure class="reveal p-6 rounded-2xl bg-white/5 border border-white/10 shadow-card">
+            <blockquote class="text-brand-soft leading-relaxed">"Tempatnya luas, tropical vibes banget, banyak spot
+              cantik. Kopi dan makanan enak, harga aman buat mahasiswa."</blockquote>
+            <figcaption class="mt-4 font-semibold text-brand-cream">Google Maps ~4-5/5</figcaption>
+          </figure>
+          <figure class="reveal p-6 rounded-2xl bg-white/5 border border-white/10 shadow-card">
+            <blockquote class="text-brand-soft leading-relaxed">"Sunset view-nya cakep, cocok buat foto golden hour.
+              WiFi stabil, colokan banyak, nyaman WFC."</blockquote>
+            <figcaption class="mt-4 font-semibold text-brand-cream">Pengunjung tetap</figcaption>
+          </figure>
+          <figure class="reveal p-6 rounded-2xl bg-white/5 border border-white/10 shadow-card">
+            <blockquote class="text-brand-soft leading-relaxed">"Event live music Sun Stage bikin malam makin hidup,
+              tapi siap-siap agak ramai di jam puncak."</blockquote>
+            <figcaption class="mt-4 font-semibold text-brand-cream">Pecinta live music</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 space-y-8">
+      <div class="flex flex-col lg:flex-row gap-10">
+        <div class="flex-1 space-y-3 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-brand-base/80">Visit Us</p>
+          <h2 class="font-heading text-3xl sm:text-4xl text-brand-base">Lokasi &amp; Kontak</h2>
+          <!-- ALAMAT & JAM BUKA -->
+          <p class="text-slate-700">Jl. Nologaten, Nologaten, Condongcatur, Kec. Depok, Kab. Sleman, DI Yogyakarta
+            55281<br />
+            Setiap hari: 09.00 - 00.30 WIB<br /><span class="text-sm text-slate-600">Patokan: di belakang Mall Plaza
+              Ambarrukmo (Amplaz), area kompleks Nologaten.</span></p>
+          <div class="grid sm:grid-cols-2 gap-3 text-sm text-slate-700">
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="font-semibold text-brand-base">Call</p>
+              <p>0811-279-1000</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="font-semibold text-brand-base">WhatsApp</p>
+              <p>0811-279-1000</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="font-semibold text-brand-base">Email</p>
+              <p>Tidak tersedia</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white shadow-card border border-white/70">
+              <p class="font-semibold text-brand-base">Linktree</p>
+              <a href="https://linktr.ee/sunsetcoffeeandeatery"
+                class="text-brand-base hover:underline">linktr.ee/sunsetcoffeeandeatery</a>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <!-- LINK WHATSAPP -->
+            <a href="https://wa.me/628112791000"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-brand-base text-white shadow hover:-translate-y-0.5 hover:shadow-lg transition">
+              <span>WhatsApp</span>
+            </a>
+            <!-- LINK INSTAGRAM -->
+            <a href="https://instagram.com/sunset_jogja"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-brand-base text-brand-base hover:bg-brand-soft transition">
+              <span>Instagram</span>
+            </a>
+            <!-- CTA GOFOOD -->
+            <a href="https://gofood.co.id/en/yogyakarta/restaurant/sunset-coffee-eatery-jl-nologaten-caturtunggal-277e8cb0-237a-4564-83b4-b6eaa249b5cb"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-brand-accent text-brand-dark shadow hover:-translate-y-0.5 hover:shadow-lg transition">
+              <span>Order GoFood</span>
+            </a>
+            <!-- CTA TIKTOK -->
+            <a href="https://www.tiktok.com/@sunsetcoffeeandeatery"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-full border border-brand-base text-brand-base hover:bg-brand-soft transition">
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+        <div class="flex-1 reveal">
+          <div class="h-full min-h-[280px] rounded-3xl overflow-hidden shadow-card border border-white/70 bg-white">
+            <iframe title="Map" class="w-full h-full"
+              src="https://www.google.com/maps?q=Sunset+Coffee+%26+Eatery+Nologaten+Yogyakarta&output=embed"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/60 bg-white/70">
+    <div
+      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between text-sm text-slate-600">
+      <p>(c) 2025 Sunset Coffee &amp; Eatery. Where Every Sunset Feels Like Home.</p>
+      <p class="mt-2 sm:mt-0">Tropical aesthetic ala Bali, ramah kantong, sunset view Juara.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = mobileMenu.style.maxHeight && mobileMenu.style.maxHeight !== '0px';
+      mobileMenu.style.maxHeight = isOpen ? '0px' : mobileMenu.scrollHeight + 'px';
+    });
+
+    /* SCROLL ANIMATION */
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReduced && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('opacity-0', 'translate-y-6');
+            entry.target.classList.add('opacity-100', 'translate-y-0');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach((el) => {
+        el.classList.add('opacity-0', 'translate-y-6', 'transition', 'duration-700', 'ease-out');
+        observer.observe(el);
+      });
+    }
+
+    /* SMOOTH NAVIGATION + SECTION PULSE */
+    const anchorLinks = document.querySelectorAll('a[href^="#"]');
+    const pulse = (el) => {
+      el.classList.add('shadow-[0_0_0_12px_rgba(241,154,62,0.16)]', 'transition-shadow', 'duration-700');
+      setTimeout(() => {
+        el.classList.remove('shadow-[0_0_0_12px_rgba(241,154,62,0.16)]', 'transition-shadow', 'duration-700');
+      }, 900);
+    };
+    anchorLinks.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const targetId = link.getAttribute('href');
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          mobileMenu.style.maxHeight = '0px';
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(() => pulse(targetEl), 450);
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
